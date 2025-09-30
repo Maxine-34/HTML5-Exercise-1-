@@ -1,0 +1,66 @@
+body {
+    background-color: rgb(252, 247, 232);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: rgb(6, 8, 24);
+}
+
+nav {
+    text-align: center;
+    background-color: rgb(241, 210, 141);
+    padding: 15px;
+    margin: 0px;
+    border-radius: 20px;
+}
+
+a {
+    padding: 12%;
+}
+
+header {
+    text-align: center;
+    background-color: rgb(64, 102, 138);
+    border-radius: 30px;
+    padding: 5px;
+}
+
+.heading {
+    text-align: center;
+    background-color: rgb(241, 210, 141);
+    padding: 10px;
+    margin: 0px;
+    border-radius: 15px;
+}
+section {
+    float: left;
+    width: 50%;
+    margin: 20px;
+    margin-left: 0px;
+    margin-top: 5px;
+    margin-bottom: 5px;
+    background-color: rgb(64, 102, 138);
+    border-radius: 25px;
+    padding: 20px;
+}
+
+aside {
+    margin: 20px;
+    margin-top: 5px;
+    padding: 20px;
+    background-color: rgb(241, 210, 141);
+    border-radius: 25px;
+
+}
+
+aside h3 {
+    background-color: rgb(64, 102, 138);
+    padding: 10px;
+}
+
+footer {
+    clear: left;
+    text-align: center;
+    background-color: rgb(241, 210, 141);
+    margin: 0px;
+    padding: 10px;
+    border-radius: 20px;
+}
